@@ -1,4 +1,4 @@
-[Background Report Draft]
+#Background Report Draft
 
 E-Tuition Report
 E-tuition is a brand-new way of educating students from key stage 2 to key stage 4 through online lessons and will be educating from home rather than face to face lessons in school. With Covid-19 pandemic in effect from 2020 and still happening as from today with restrictions over, parents are worrying about their children not being able to handle the rules of the pandemic. So, me and my team suggested a website to help children in KS2 TO KS4 learn in a safer environment and will benefit for both the parents and their child's safety. How it will work is that it will provide lessons online via online video calls and we will provide qualified teachers to help students gain a better education in a safer environment for students to learn. 
