@@ -1,4 +1,5 @@
 ## Class Diagram
+![Class-Diagram](https://github.com/BNU-550/asp-team-project-e-tuition/blob/main/Photos/Class%20diagram.jpg)
 
 ## Use Case Diagram
 ![Use-Case](https://github.com/BNU-550/asp-team-project-e-tuition/blob/main/Photos/USE_CASE.PNG)
