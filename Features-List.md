@@ -1,6 +1,6 @@
 ## Features List
 
-1. Select Subject level: the Customer can select what level of education they want for a subject (Primary, GCSE, A level etc.)
+1. Select Subject level: the Customer can select what level of education they want for a subject (Primary and GCSE)
 2. Booking features: Allows the Customer to book a tutor for their child.
 3. Tutors overview page: A page displaying information on the tutors. (What subjects they teach, average rating and qualifications)
 4. Staff page: A page listing all the staff and their contact information
