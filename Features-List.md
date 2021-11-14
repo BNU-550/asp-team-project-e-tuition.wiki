@@ -11,4 +11,3 @@
 9. View Prices: The Customer is able to view the prices for the different periods of time they would want a tutor for
 10. Locations: The Customer is able to see all the areas in which the tutors operate
 11. Update tutor availability: Staff can update what tutors are available and who aren't on the website.
-12. View packages: The customer can view packages and bundles of lessons in case they don't want to book the amount of lessons manually.
