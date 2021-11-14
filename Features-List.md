@@ -4,7 +4,7 @@
 2. Booking features: Allows the parent to book a tutor and lessons for their child.
 3. Tutors overview page: A page displaying information on the tutors. (What subjects they teach, average rating and qualifications)
 4. Staff crud pages: A page listing all the staff and their contact information
-5. Profile page: Every Customer will have a profile with their account details(Name, Email, etc.), they can also edit the details on this page.
+5. crud page: Every person will have a crud with their account details(Name, Email, etc.), they can also edit the details on this page.
 6. View subjects and levels: Customer will be able to search through all the subjects and education levels we provide
 7. Add ratings for tutors: the Customer will be able to give a rating of 1-5 stars to a tutor
 8. Check tutor availability: In the overview, the tutors working times will be displayed
