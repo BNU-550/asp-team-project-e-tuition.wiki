@@ -1,6 +1,6 @@
 ## Features List
 
-1. Select Subject level: the Parent can select what level of education they want for a subject (Primary and GCSE)
+1. Select Subject level: the Parent can select what level of education they want for a subject from KS1-4 (Primary-GCSE)
 2. Booking features: Allows the parent to book a tutor and lessons for their child.
 3. Tutors overview page: A page displaying information on the tutors. (What subjects they teach, average rating and qualifications)
 4. Staff crud pages: A page listing all the staff and their contact information
