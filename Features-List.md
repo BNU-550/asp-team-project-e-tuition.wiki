@@ -10,4 +10,4 @@
 8. Crud tutor availability: In the overview, the tutors working times will be displayed.
 9. View Prices: The parent is able to view the prices for the different periods of time they would want a tutor for
 10. Locations: The parent is able to see all the areas in which the tutors operate
-11. Update tutor availability: Staff can update what tutors are available and who isn't on the website.
+11. Update tutor availability: Tutors can update when they are and aren't available for booking.
